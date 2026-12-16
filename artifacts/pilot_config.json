@@ -1,0 +1,26 @@
+{
+  "chosen_maxsize": 17,
+  "criterion": "mean selected validation RMSE across seeds 71 and 72 on clean validation grid",
+  "mean_validation_rmse": {
+    "9": 0.004863715769107874,
+    "17": 0.0035262052395350425
+  },
+  "seeds": [
+    71,
+    72
+  ],
+  "n_train": 60,
+  "maxsize_options": [
+    9,
+    17
+  ],
+  "niterations": 15,
+  "populations": 5,
+  "s": 0.5,
+  "h": 0.5,
+  "validation_grid": {
+    "n_points": 37,
+    "min": 0.05,
+    "max": 0.95
+  }
+}
