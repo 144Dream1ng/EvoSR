@@ -1,0 +1,113 @@
+{
+  "metadata_and_digest_source": "https://datadryad.org/api/v2/versions/97192/files",
+  "bytes_source_template": "https://zenodo.org/records/4384753/files/{filename}?download=1",
+  "version_id": 97192,
+  "file_count": 13,
+  "generated_at_utc": "2026-12-16T00:52:56Z",
+  "files": [
+    {
+      "path": "Eda_selection_f2_to_f3_generations.r",
+      "sha256": "3c4c718f12ce933aa298ca4b18e4beda8910b25c9b426949defe1c0857983a72",
+      "sha256_source": "https://datadryad.org/api/v2/versions/97192/files",
+      "bytes_source": "https://zenodo.org/records/4384753/files/Eda_selection_f2_to_f3_generations.r?download=1",
+      "status": "downloaded_verified",
+      "size_bytes": 14542
+    },
+    {
+      "path": "genotypes_all_crosses_454_markers.csv",
+      "sha256": "a53996a2b7f74985aa8d19284ae9d4f7c5c32d1f51f4580cce880434ea0c9d7c",
+      "sha256_source": "https://datadryad.org/api/v2/versions/97192/files",
+      "bytes_source": "https://zenodo.org/records/4384753/files/genotypes_all_crosses_454_markers.csv?download=1",
+      "status": "downloaded_verified",
+      "size_bytes": 19105370
+    },
+    {
+      "path": "Joinmap_input_files_for_each_f1xf1_family_of_f2s.zip",
+      "sha256": "ccfe7f082b192de5ca77dd14f2576807638a12e4705518e30a12606ec28e54d8",
+      "sha256_source": "https://datadryad.org/api/v2/versions/97192/files",
+      "bytes_source": "https://zenodo.org/records/4384753/files/Joinmap_input_files_for_each_f1xf1_family_of_f2s.zip?download=1",
+      "status": "downloaded_verified",
+      "size_bytes": 45451
+    },
+    {
+      "path": "joinmap_linkage_map.csv",
+      "sha256": "8fe61f8db5fff445c0721b9fece7a41eaef8d49829505b834bf466064b84850c",
+      "sha256_source": "https://datadryad.org/api/v2/versions/97192/files",
+      "bytes_source": "https://zenodo.org/records/4384753/files/joinmap_linkage_map.csv?download=1",
+      "status": "downloaded_verified",
+      "size_bytes": 12636
+    },
+    {
+      "path": "loberg_lake_files.zip",
+      "sha256": "a155c97c9b11b63747c1daa1499ad905542b7908529f61e40c41b334f73147a4",
+      "sha256_source": "https://datadryad.org/api/v2/versions/97192/files",
+      "bytes_source": "https://zenodo.org/records/4384753/files/loberg_lake_files.zip?download=1",
+      "status": "downloaded_verified",
+      "size_bytes": 529908
+    },
+    {
+      "path": "parentage_454_markers.r",
+      "sha256": "84d4c50f93b5207a1e3eec2ba5ce307380305cc44a19d559772d710021f2c589",
+      "sha256_source": "https://datadryad.org/api/v2/versions/97192/files",
+      "bytes_source": "https://zenodo.org/records/4384753/files/parentage_454_markers.r?download=1",
+      "status": "downloaded_verified",
+      "size_bytes": 11803
+    },
+    {
+      "path": "parentage_of_f2_females.csv",
+      "sha256": "5b6a73f982d75ed62a8f805c5c8bee7723d9021474988fe2578b7a3d3aa5596f",
+      "sha256_source": "https://datadryad.org/api/v2/versions/97192/files",
+      "bytes_source": "https://zenodo.org/records/4384753/files/parentage_of_f2_females.csv?download=1",
+      "status": "downloaded_verified",
+      "size_bytes": 6377
+    },
+    {
+      "path": "parentage_of_f3_offspring.csv",
+      "sha256": "043f3b39461a7b2e49aa40f825ae7f5070562789edd09f0b9e3736b164eda65b",
+      "sha256_source": "https://datadryad.org/api/v2/versions/97192/files",
+      "bytes_source": "https://zenodo.org/records/4384753/files/parentage_of_f3_offspring.csv?download=1",
+      "status": "downloaded_verified",
+      "size_bytes": 15109
+    },
+    {
+      "path": "READ.ME",
+      "sha256": "fe5f522b812708a76c7fe7dc684f749bf81c68f51fd4ed445e579d39a961b150",
+      "sha256_source": "https://datadryad.org/api/v2/versions/97192/files",
+      "bytes_source": "https://zenodo.org/records/4384753/files/READ.ME?download=1",
+      "status": "downloaded_verified",
+      "size_bytes": 4001
+    },
+    {
+      "path": "rqtl_analysis.r",
+      "sha256": "58fa5f8c6470c671588e664c17a5fe454c0e9eba47c8775398a2bc86e90ab5ad",
+      "sha256_source": "https://datadryad.org/api/v2/versions/97192/files",
+      "bytes_source": "https://zenodo.org/records/4384753/files/rqtl_analysis.r?download=1",
+      "status": "downloaded_verified",
+      "size_bytes": 61672
+    },
+    {
+      "path": "Rqtl_input_files_-_genotypes.zip",
+      "sha256": "759ce008c272e107c93308fdc318007ae83ed97cf3d0c3c1e7dc8de7ec6a5426",
+      "sha256_source": "https://datadryad.org/api/v2/versions/97192/files",
+      "bytes_source": "https://zenodo.org/records/4384753/files/Rqtl_input_files_-_genotypes.zip?download=1",
+      "status": "downloaded_verified",
+      "size_bytes": 89299
+    },
+    {
+      "path": "Rqtl_input_files_-_traits.zip",
+      "sha256": "0dabfbf9b3a22e60e09d4b706cefae306fa68df4e0a046a4fe4b33fd8a126507",
+      "sha256_source": "https://datadryad.org/api/v2/versions/97192/files",
+      "bytes_source": "https://zenodo.org/records/4384753/files/Rqtl_input_files_-_traits.zip?download=1",
+      "status": "downloaded_verified",
+      "size_bytes": 6021
+    },
+    {
+      "path": "sex_of_F3s_and_genotypes_at_sex_linked_markers.csv",
+      "sha256": "95fa4df710f6dc9f0242d7348e6464ec83559ba9ae1d5d8fbf526075a8e3f839",
+      "sha256_source": "https://datadryad.org/api/v2/versions/97192/files",
+      "bytes_source": "https://zenodo.org/records/4384753/files/sex_of_F3s_and_genotypes_at_sex_linked_markers.csv?download=1",
+      "status": "downloaded_verified",
+      "size_bytes": 18417
+    }
+  ]
+}
