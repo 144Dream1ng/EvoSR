@@ -1,0 +1,175 @@
+{
+  "loberg": {
+    "source": "data/raw/loberg_lake_files.zip:loberg lake Eda frequencies over time.csv",
+    "missingness": {
+      "total_rows": 28,
+      "observed_rows": 10,
+      "missing_rows": 18,
+      "observed_years": [
+        1992,
+        1994,
+        1996,
+        1999,
+        2001,
+        2003,
+        2005,
+        2007,
+        2008,
+        2010
+      ],
+      "missing_years": [
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1993,
+        1995,
+        1997,
+        1998,
+        2000,
+        2002,
+        2004,
+        2006,
+        2009
+      ],
+      "year_range": [
+        1983,
+        2010
+      ],
+      "validated_observed_rows": 10,
+      "mismatched_observed_rows": 0,
+      "mismatched_years": [],
+      "missingness_rate": 0.6428571428571429
+    },
+    "count_validation": {
+      "validated_observed_rows": 10,
+      "mismatched_observed_rows": 0
+    }
+  },
+  "f2": {
+    "marker": "chrIV:12815024",
+    "source_geno": "data/raw/Rqtl_input_files_-_genotypes.zip:rqtlAll.geno.csv",
+    "source_pheno": "Rqtl_input_files_-_traits.zip:rqtlAll.pheno.csv",
+    "n_total": 224,
+    "n_with_genotype": 208,
+    "n_missing_genotype": 16,
+    "genotype_counts": {
+      "1": 55,
+      "2": 99,
+      "3": 54
+    },
+    "genotype_labels": {
+      "1": "AA (marine/high allele)",
+      "2": "AB",
+      "3": "BB (freshwater/low allele)"
+    },
+    "actual_mean_fitness_by_genotype": {
+      "1": 1.6181818181818182,
+      "2": 1.7777777777777777,
+      "3": 3.185185185185185
+    },
+    "mean_fitness_by_genotype": {
+      "1": 1.6181818181818182,
+      "2": 1.7777777777777777,
+      "3": 3.185185185185185
+    },
+    "relative_fitness_by_genotype": {
+      "1": 0.5080338266384778,
+      "2": 0.5581395348837209,
+      "3": 1.0
+    },
+    "freshwater_allele": "B (low allele; genotype 3 = BB)",
+    "freshwater_allele_frequency": 0.49759615384615385,
+    "weighted_freshwater_frequency": 0.5904684032914201,
+    "predicted_next_generation_freshwater_frequency": 0.5904684032914201
+  },
+  "f3": {
+    "marker": "chrIV:12815024",
+    "source_genotypes": "data/raw/genotypes_all_crosses_454_markers.csv",
+    "source_parentage": "data/raw/parentage_of_f3_offspring.csv",
+    "source_pheno": "Rqtl_input_files_-_traits.zip:rqtlAll.pheno.csv",
+    "parentage_filter": {
+      "f2_must_be_in_rqtl_pheno": true,
+      "parentage_probability_threshold": 0.6,
+      "genotype_probability_threshold": 0.99,
+      "allowed_genotypes": [
+        "AA",
+        "AC",
+        "CC"
+      ]
+    },
+    "parentage_rows": 498,
+    "assigned_n": 474,
+    "valid_n": 447,
+    "excluded_n": 27,
+    "exclusion_reasons": {
+      "genotype_missing": 0,
+      "genotype_not_aa_ac_cc": 0,
+      "genotype_probability_below_threshold": 27
+    },
+    "parentage_exclusions": {
+      "f2_not_in_rqtl_pheno": 13,
+      "parentage_probability_below_threshold": 11,
+      "total_excluded": 24
+    },
+    "genotype_counts": {
+      "AC": 241,
+      "CC": 140,
+      "AA": 66
+    },
+    "genotype_counts_valid": {
+      "AA": 66,
+      "AC": 241,
+      "CC": 140
+    },
+    "freshwater_allele": "C (low allele; genotype CC)",
+    "freshwater_allele_frequency": 0.5827740492170023,
+    "frequency_weighted_by_assigned_n": 0.54957805907173,
+    "frequency_weighted_by_assigned_n_is_diagnostic_not_estimator": true,
+    "frequency_weighted_by_assigned_n_note": "Diagnostic only: excluded/missing genotypes contribute zero freshwater alleles. This is not a valid allele-frequency estimator.",
+    "r_reference": {
+      "counts": {
+        "AA": 66,
+        "AC": 241,
+        "CC": 139,
+        "NA": 28
+      },
+      "freshwater_allele_frequency": 0.5474684
+    },
+    "comparison_with_r": {
+      "our_valid_counts": {
+        "AA": 66,
+        "AC": 241,
+        "CC": 140
+      },
+      "r_comment_counts": {
+        "AA": 66,
+        "AC": 241,
+        "CC": 139,
+        "NA": 28
+      },
+      "count_differences": {
+        "AA": 0,
+        "AC": 0,
+        "CC": 1,
+        "NA": -1
+      },
+      "our_freshwater_allele_frequency": 0.5827740492170023,
+      "our_frequency_weighted_by_assigned_n": 0.54957805907173,
+      "r_reported_freshwater_allele_frequency": 0.5474684,
+      "forced_match": false,
+      "note": "Counts and frequency are reported as computed; they are not forced to match the R comments (66, 241, 139, 28 NA; 0.5474684)."
+    }
+  },
+  "comparison": {
+    "f2_weighted_freshwater_frequency": 0.5904684032914201,
+    "f3_observed_freshwater_frequency": 0.5827740492170023,
+    "r_reported_f3_frequency": 0.5474684,
+    "forced_match": false
+  }
+}
