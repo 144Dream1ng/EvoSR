@@ -1,0 +1,39 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Raw data (keep local, never commit)
+data/raw/
+
+# Caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+
+# Temporary files and outputs
+tmp/
+temp/
+*.tmp
+*.log
+outputs/
+results/
+runs/
+
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials*.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
