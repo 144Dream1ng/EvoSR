@@ -7,6 +7,7 @@
 ## Loberg 시계열
 - `EDAFcount`, `EDATotcount`는 `EDAFF`, `EDAFM`, `EDAMM` 유전형 수로 검증한다.
 - 결측 연도는 보간하지 않고 제외한다.
+- 세대 시작 빈도는 랜덤 교배 하디-바인베르크 평형을 가정한다.
 - `n`은 유전자 복제본(copy) 수이며, `fish_n`은 추정 개체 수다.
 
 ## F2–F3 분리
@@ -14,7 +15,9 @@
 - F2는 `rqtlAll.geno.csv`의 `chrIV:12815024` marker와 `rqtlAll.pheno.csv`의 `noffspring.p0.6`를 사용한다.
 - F3는 parentage 확률 0.6 이상이고 F2 암컷이 rqtl 표현형에 있는 개체만 사용한다.
 - F3 marker는 `genotypes_all_crosses_454_markers.csv`에서 SNP.Name이 `chrIV:12815024|`로 시작하고 교배 F3, genotype AA/AC/CC, 확률 0.99 이상인 것만 사용한다.
+- F2와 F3는 같은 표지 chrIV:12815024를 쓰지만 코딩이 다르다(F2 B, F3 C). 이것은 직접적인 인과 증명이 아니다.
 - R 주석의 66, 241, 139, 28 NA와 0.5474684는 비교용으로만 보고하며 강제 일치시키지 않는다.
+- R 주석의 519/948은 산술 추론이다. 유효 분모는 519/892다. 447과 446은 미해결이다.
 
 ## 분할과 누출 방지
 - 시간순(chronological) 분할을 사용한다.
